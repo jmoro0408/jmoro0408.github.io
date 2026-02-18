@@ -15,9 +15,9 @@
   padding: 20px 30px;
   width: 100%;
   max-width: 1200px;
-  background: rgba(255, 255, 255, 0.85);
-  border: 4px ridge $border-color;
-  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.3);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
 }
 
 .grid {

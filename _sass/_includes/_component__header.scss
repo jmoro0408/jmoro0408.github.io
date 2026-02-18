@@ -8,9 +8,9 @@
 
 .header--main {
   padding: 20px 0;
-  background: linear-gradient(to bottom, #FFFFFF 0%, #C0C0C0 100%);
-  border-bottom: 4px ridge $border-color;
-  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.3);
+  background: transparent;
+  border-bottom: 2px solid $border-color;
+  box-shadow: none;
 
   .header__logo {
     display: block;
@@ -27,9 +27,8 @@
     font-weight: $sitetitle-weight;
     letter-spacing: $sitetitle-spacing;
     line-height: 1;
-    color: $accent-color;
-    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3),
-                 3px 3px 0px $accent-secondary-color;
+    color: $text-dark-color;
+    text-shadow: none;
     text-decoration: none;
 
     @include mq(tabletp) {
@@ -41,9 +40,8 @@
     }
 
     &:hover {
-      color: $accent-secondary-color;
-      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3),
-                   3px 3px 0px $accent-color;
+      color: $accent-color;
+      text-shadow: none;
     }
   }
 
@@ -216,31 +214,27 @@
       font-size: 14px;
       line-height: 18px;
       display: inline-block;
-      color: $text-dark-color;
+      color: $link-color;
       font-weight: bold;
       letter-spacing: 0;
-      text-transform: uppercase;
-      background: #C0C0C0;
-      padding: 8px 16px;
-      border-top: 3px solid #FFFFFF;
-      border-left: 3px solid #FFFFFF;
-      border-right: 3px solid #808080;
-      border-bottom: 3px solid #808080;
-      box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5);
-      text-decoration: none;
+      text-transform: capitalize;
+      background: transparent;
+      padding: 4px 8px;
+      border: 0;
+      box-shadow: none;
+      text-decoration: underline;
 
       &:hover {
-        background: #D0D0D0;
+        background: transparent;
+        color: $link-visited-color;
       }
 
       &:active,
       &.active-link {
-        border-top: 3px solid #808080;
-        border-left: 3px solid #808080;
-        border-right: 3px solid #FFFFFF;
-        border-bottom: 3px solid #FFFFFF;
-        padding: 9px 15px 7px 17px;
-        background: $accent-secondary-color;
+        color: $link-visited-color;
+        border: 0;
+        padding: 4px 8px;
+        background: transparent;
       }
     }
 

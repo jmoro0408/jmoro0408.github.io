@@ -6,9 +6,9 @@
 
 .footer {
 	padding: 40px 0;
-	background: linear-gradient(to top, #FFFFFF 0%, #C0C0C0 100%);
-	border-top: 4px ridge $border-color;
-	box-shadow: 0 -4px 0px rgba(0, 0, 0, 0.3);
+	background: transparent;
+	border-top: 2px solid $border-color;
+	box-shadow: none;
 	text-align: center;
 
 	.footer__logo {
@@ -50,16 +50,16 @@
 	}
 
 	.footer__visitor-counter {
-		font-family: $monospace-font;
-		font-size: 16px;
-		font-weight: bold;
-		color: #FF0000;
-		background: #000000;
-		padding: 8px 16px;
-		border: 3px ridge $border-color;
-		display: inline-block;
+		font-family: $title-font;
+		font-size: 18px;
+		font-weight: normal;
+		color: $text-dark-color;
+		background: transparent;
+		padding: 20px 0;
+		border: 0;
+		display: block;
 		margin: 20px 0;
-		letter-spacing: 2px;
+		letter-spacing: 0;
 	}
 
 	.footer__netscape {
