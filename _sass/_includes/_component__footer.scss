@@ -5,8 +5,11 @@
 // - - - - - - - - - - - - - - - - - -
 
 .footer {
-	@include transition(all 0.4s ease-in-out 0.8s);
-	padding: 64px 0;
+	padding: 40px 0;
+	background: transparent;
+	border-top: 2px solid $border-color;
+	box-shadow: none;
+	text-align: center;
 
 	.footer__logo {
 		justify-self: center;
@@ -46,19 +49,85 @@
 		}
 	}
 
+	.footer__visitor-counter {
+		font-family: $title-font;
+		font-size: 18px;
+		font-weight: normal;
+		color: $text-dark-color;
+		background: transparent;
+		padding: 20px 0;
+		border: 0;
+		display: block;
+		margin: 20px 0;
+		letter-spacing: 0;
+	}
+
+	.footer__netscape {
+		font-size: 12px;
+		color: $text-medium-color;
+		font-style: italic;
+		margin-top: 10px;
+	}
+
 	@include mq(tabletp) {
-		padding: 80px 0;
+		padding: 60px 0;
 
 		.wrap {
-			grid-template-columns: 1fr 1fr;
+			grid-template-columns: 1fr;
 		}
 
 		.footer__logo {
-			justify-self: start;
+			justify-self: center;
 		}
-		
+
 		.footer__copyright {
-			justify-self: end;
+			justify-self: center;
 		}
 	}
+}
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Browser Badges
+
+.browser-badges {
+	display: flex;
+	justify-content: center;
+	gap: 15px;
+	flex-wrap: wrap;
+	margin: 20px 0;
+	padding: 10px 0;
+
+	.badge {
+		background: #C0C0C0; // Silver
+		border: 2px outset #FFFFFF;
+		border-top-color: #FFFFFF;
+		border-left-color: #FFFFFF;
+		border-right-color: #808080;
+		border-bottom-color: #808080;
+		padding: 6px 12px;
+		font-size: 11px;
+		font-weight: bold;
+		color: #000080;
+		box-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+		text-shadow: 1px 1px 0px rgba(255,255,255,0.5);
+		font-family: $body-font;
+		letter-spacing: 0.5px;
+
+		&:hover {
+			box-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+			transform: translate(1px, 1px);
+		}
+	}
+
+	.y2k-badge {
+		background: #FFFF00; // Bright yellow
+		color: #FF0000; // Red text
+		animation: blink 1.5s infinite;
+		border-color: #FFA500;
+	}
+}
+
+@keyframes blink {
+	0%, 49% { opacity: 1; }
+	50%, 75% { opacity: 0.4; }
+	76%, 100% { opacity: 1; }
 }

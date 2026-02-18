@@ -1,0 +1,26 @@
+// -----------------------------------------------------------------------------
+// 90s Flame Dividers
+// -----------------------------------------------------------------------------
+
+.flame-divider {
+  text-align: center;
+  margin: 40px 0;
+  padding: 20px 0;
+
+  .flame-gif {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    image-rendering: pixelated; // Keep that crispy GIF look
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+
+    @include mq(tabletl) {
+      max-width: 700px;
+    }
+
+    @include mq(laptop) {
+      max-width: 800px;
+    }
+  }
+}

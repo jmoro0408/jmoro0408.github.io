@@ -15,8 +15,33 @@
 			{% if site.data.settings.footer_settings.tagline %}
 			<p>{{ site.data.settings.footer_settings.tagline }}</p>
 			{% endif %}
+
+			<div class="footer__visitor-counter">
+				{% assign random_seed = site.time | date: "%s" | modulo: 1000 %}
+				You are visitor #{{ random_seed | plus: 42069 }}
+			</div>
+
+			<p class="footer__netscape">Best viewed in Netscape Navigator 4.0 at 800x600</p>
+
+			<!-- Browser Badges -->
+			<div class="browser-badges">
+				<span class="badge y2k-badge">
+					⚠️ Y2K COMPLIANT ⚠️
+				</span>
+				<span class="badge">
+					🖥️ 800x600 OPTIMIZED
+				</span>
+				<span class="badge">
+					💻 HAND-CODED HTML
+				</span>
+				<span class="badge">
+					🌐 FRAMES-FREE ZONE
+				</span>
+			</div>
+
 			<span class="footnote">© {{ 'now' | date: "%Y" }} {{ site.data.settings.basic_settings.site_title }}</span>
 			<a href="https://jekyllthemes.io" class="footnote" target="_blank">Jekyll Themes</a>
 		</div>
 
 	</div>
+</footer>

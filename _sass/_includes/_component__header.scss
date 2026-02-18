@@ -7,7 +7,10 @@
 // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Header
 
 .header--main {
-  padding: 40px 0;
+  padding: 20px 0;
+  background: transparent;
+  border-bottom: 2px solid $border-color;
+  box-shadow: none;
 
   .header__logo {
     display: block;
@@ -15,6 +18,7 @@
     width: $logo-width;
     position: relative;
     z-index: 10;
+    border: 3px ridge $border-color;
   }
 
   .header__title {
@@ -24,6 +28,8 @@
     letter-spacing: $sitetitle-spacing;
     line-height: 1;
     color: $text-dark-color;
+    text-shadow: none;
+    text-decoration: none;
 
     @include mq(tabletp) {
       font-size: $sitetitle-medium;
@@ -35,6 +41,7 @@
 
     &:hover {
       color: $accent-color;
+      text-shadow: none;
     }
   }
 
@@ -207,10 +214,28 @@
       font-size: 14px;
       line-height: 18px;
       display: inline-block;
-      color: $text-dark-color;
-      font-weight: $button-weight;
-      letter-spacing: $button-spacing;
-      text-transform: uppercase;
+      color: $link-color;
+      font-weight: bold;
+      letter-spacing: 0;
+      text-transform: capitalize;
+      background: transparent;
+      padding: 4px 8px;
+      border: 0;
+      box-shadow: none;
+      text-decoration: underline;
+
+      &:hover {
+        background: transparent;
+        color: $link-visited-color;
+      }
+
+      &:active,
+      &.active-link {
+        color: $link-visited-color;
+        border: 0;
+        padding: 4px 8px;
+        background: transparent;
+      }
     }
 
     .menu__cta__link {

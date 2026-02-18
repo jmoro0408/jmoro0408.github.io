@@ -1,0 +1,31 @@
+// -----------------------------------------------------------------------------
+// 90s Marquee Announcement Bar
+// -----------------------------------------------------------------------------
+
+.marquee-container {
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FFD700); // Gold gradient
+  border-top: 3px ridge #000080;
+  border-bottom: 3px ridge #000080;
+  padding: 8px 0;
+  position: relative;
+  z-index: 100;
+
+  // Ensure it's above other content
+  @include mq(tabletp) {
+    position: sticky;
+    top: 0;
+  }
+
+  marquee {
+    color: #000080; // Navy blue text
+    font-family: $body-font;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 1px 1px 0px rgba(255,255,255,0.5);
+    display: block;
+
+    @include mq(tabletl) {
+      font-size: 18px;
+    }
+  }
+}

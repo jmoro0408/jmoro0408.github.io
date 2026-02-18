@@ -5,15 +5,21 @@
 // - - - - - - - - - - - - - - - - - -
 
 .post__card {
-  transition: all 120ms;
   box-sizing: content-box;
+  border: 4px ridge $border-color;
+  padding: 15px;
+  background: $background-alt-color;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.3);
+  position: relative;
 
   &:hover {
-    transform: translateY(-4px);
+    border-color: $accent-color;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.4);
   }
 
   .post__link {
     display: block;
+    text-decoration: none;
   }
 
   .post__image {
@@ -22,10 +28,24 @@
     background-size: cover;
     background-position: center;
     margin-bottom: 16px;
+    border: 3px solid $border-color;
   }
 
   .post__date {
     margin-bottom: 6px;
+    background: #FFFF00;
+    color: $text-dark-color;
+    padding: 4px 8px;
+    display: inline-block;
+    font-weight: bold;
+    border: 2px solid $text-dark-color;
+  }
+
+  .post__new-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    height: 40px;
   }
 
   @include mq("460px") {

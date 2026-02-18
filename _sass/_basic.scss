@@ -12,19 +12,23 @@ html, body {
 }
 
 body {
-	background: $background-color;
+	background: $background-color url('/images/90s-assets/tile-bg.gif');
 	font-family: $body-font;
 	font-weight: $regular-weight;
 	font-style: normal;
 	color: $text-dark-color;
 	-webkit-font-smoothing: antialiased;
 	overflow-x: hidden;
+	border: 0;
+	min-height: 100vh;
+	box-sizing: border-box;
 }
 
 hr {
 	border: 0;
-	height: 2px;
-	background-color: $border-color;
+	height: 20px;
+	background: url('/images/90s-assets/flame-divider.gif') repeat-x center;
+	margin: 20px 0;
 }
 
 
@@ -170,13 +174,14 @@ input[type="email"],
 textarea {
 	background-color: white;
   display: block;
-  border: 0;
-  border-bottom: 1px solid $border-color;
+  border: 2px inset $border-color;
   @extend p;
-	padding: 12px 0 16px;
-	
+	padding: 8px 12px;
+
 	&:focus {
-		border-bottom-color: $text-dark-color;
+		background-color: #FFFF99;
+		border-color: $accent-color;
+		outline: none;
 	}
 
 	&:-webkit-autofill {
@@ -210,4 +215,47 @@ textarea {
 .input-submit {
 	display: flex;
 	justify-content: flex-end;
+}
+
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Mobile Optimizations
+
+@media only screen and (max-width: 767px) {
+	body {
+		border-width: 4px;
+	}
+
+	.wrap {
+		border-width: 3px;
+		padding: 15px 20px;
+		box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.3);
+	}
+
+	h1, h2, h3, h4, h5, h6 {
+		text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.3);
+	}
+
+	.button--text,
+	.button--fill {
+		padding: 6px 12px;
+		border-width: 2px;
+		font-size: 12px;
+
+		&:active {
+			padding: 7px 11px 5px 13px;
+		}
+	}
+
+	.post__card {
+		border-width: 3px;
+		box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.3);
+	}
+
+	.header--main {
+		border-bottom-width: 3px;
+	}
+
+	.footer {
+		border-top-width: 3px;
+	}
 }

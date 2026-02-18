@@ -7,7 +7,7 @@
 .contact {
   width: 100vw;
   height: 100vh;
-  background-color: white;
+  background: $background-alt-color url('/images/90s-assets/tile-bg.gif');
   position: fixed;
   top: 10px;
   left: 0;
@@ -36,6 +36,27 @@
 		max-width: 556px;
 		margin-top: 100px;
 		padding-bottom: 80px;
+		background: white;
+		border: 5px ridge $border-color;
+		padding: 40px;
+		box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.4);
+	}
+
+	label {
+		text-transform: uppercase;
+		font-weight: bold;
+		color: $text-dark-color;
+	}
+
+	input[type="text"],
+	input[type="email"],
+	textarea {
+		border: 2px inset $border-color;
+		background: white;
+
+		&:focus {
+			background: #FFFF99;
+		}
 	}
 	
 

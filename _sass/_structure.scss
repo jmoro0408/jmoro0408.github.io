@@ -12,9 +12,12 @@
 .wrap {
 	position: relative;
 	margin: 0 auto;
-  padding: 0 30px;
+  padding: 20px 30px;
   width: 100%;
   max-width: 1200px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
 }
 
 .grid {

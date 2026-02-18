@@ -23,6 +23,8 @@
 	<title>{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} –
 		{{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}</title>
 	<meta name="description" content="{{ page.description | strip_html | xml_escape }}">
+	<meta name="keywords" content="90s, retro, geocities, angelfire, portfolio, web design, nostalgia">
+	<meta name="generator" content="Jekyll + 90s Nostalgia">
 
 	<!-- Twitter Card -->
 	<meta name="twitter:card" content="summary_large_image">
@@ -45,6 +47,15 @@
 	<!-- Styles -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
+	<style>
+		/* Disable smooth scrolling for authentic 90s feel */
+		html {
+			scroll-behavior: auto !important;
+		}
+		* {
+			scroll-behavior: auto !important;
+		}
+	</style>
 
 	<!-- Icons -->
 	<script defer src="https://use.fontawesome.com/releases/v5.1.1/js/brands.js"
@@ -80,6 +91,15 @@
 
 	{% include header.html %}
 
+	<!-- 90s Marquee Announcement Bar -->
+	<div class="marquee-container">
+		<marquee behavior="scroll" direction="left" scrollamount="3">
+			🌟 ML Engineer building cool stuff |
+			📝 Check out recent blog posts |
+			💼 Open to interesting opportunities |
+			🚀 Powered by 90s nostalgia
+		</marquee>
+	</div>
 
 	<div class="loader"><svg width="120" height="30" viewBox="0 0 120 30" xmlns="http://www.w3.org/2000/svg">
 			<circle cx="15" cy="15" r="15">

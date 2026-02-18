@@ -5,105 +5,105 @@
 // - - - - - - - - - - - - - - - - - -
 
 
-// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Basics
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Windows 95 Style Buttons
 
 .button {
   &--text {
-    font-family: $title-font;
+    font-family: $body-font;
     line-height: 18px;
     display: inline-block;
-    font-size: 13px;
+    font-size: 14px;
     color: $text-dark-color;
-    font-weight: $button-weight;
-    letter-spacing: $button-spacing;
+    font-weight: bold;
+    letter-spacing: 0;
     text-transform: uppercase;
     cursor: pointer;
+    background: #C0C0C0;
+    padding: 8px 16px;
+    border: none;
+    border-top: 3px solid #FFFFFF;
+    border-left: 3px solid #FFFFFF;
+    border-right: 3px solid #808080;
+    border-bottom: 3px solid #808080;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
 
-    &.--right {
-      --color-var: #{$text-dark-color};
-
-      &::after {
-        content: "";
-        display: inline-block;
-        width: 20px;
-        height: 10px;
-        mask: url($baseurl + "/images/icons/arrow-right-accent.svg") right center no-repeat;
-        -webkit-mask: url($baseurl + "/images/icons/arrow-right-accent.svg") right center no-repeat;
-        margin-left: 4px;
-        background-color: var(--color-var);
-      }
-
-      &:hover {
-        transform: translateX(2px);
-        opacity: 0.7;
-      }
+    &:hover {
+      background: #D0D0D0;
     }
 
+    &:active {
+      border-top: 3px solid #808080;
+      border-left: 3px solid #808080;
+      border-right: 3px solid #FFFFFF;
+      border-bottom: 3px solid #FFFFFF;
+      padding: 9px 15px 7px 17px;
+      box-shadow: inset 2px 2px 0px rgba(0, 0, 0, 0.3);
+    }
+
+    &.--right,
     &.--left {
-      --color-var: #{$text-dark-color};
-
+      &::after,
       &::before {
-        content: "";
-        display: inline-block;
-        width: 20px;
-        height: 10px;
-        mask: url($baseurl + "/images/icons/arrow-right-accent.svg") right center no-repeat;
-        -webkit-mask: url($baseurl + "/images/icons/arrow-right-accent.svg") right center no-repeat;
-        margin-right: 4px;
-        background-color: var(--color-var);
-        transform: rotate(180deg);
-      }
-
-      &:hover {
-        transform: translateX(-2px);
-        opacity: 0.7;
+        display: none;
       }
     }
 
     &--accent {
       @extend .button--text;
-      color: $accent-color;
+      background: $accent-color;
+      color: white;
 
-      &.--right::after,
-      &.--left::before {
-        background-color: $accent-color;
+      &:hover {
+        background: darken($accent-color, 10%);
       }
-    }
-
-    &:hover {
-      color: $accent-color;
     }
   }
 
   &--fill {
     @extend .button--text;
+    background: $accent-color;
     color: white;
-    background-color: $accent-color;
-    padding: 13px 20px 14px;
-    border-radius: 40px;
 
     &:hover {
-      color: white;
-      background-color: darken($color: $accent-color, $amount: 5);
+      background: darken($accent-color, 10%);
     }
 
     &:active {
-      transform: scale(0.98);
+      border-top: 3px solid #808080;
+      border-left: 3px solid #808080;
+      border-right: 3px solid #FFFFFF;
+      border-bottom: 3px solid #FFFFFF;
+      padding: 9px 15px 7px 17px;
     }
   }
 
   &--close-modal {
-    background: url($baseurl + "/images/icons/arrow-cross-accent.svg") transparentize($accent-color, 0.92) center center no-repeat;
+    background: #C0C0C0;
     width: 40px;
     height: 40px;
-    border-radius: 8px;
+    border: none;
+    border-top: 2px solid #FFFFFF;
+    border-left: 2px solid #FFFFFF;
+    border-right: 2px solid #808080;
+    border-bottom: 2px solid #808080;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: $text-dark-color;
+
+    &::after {
+      content: "✕";
+    }
 
     &:active {
-      background-color: transparentize($accent-color, 0.86);
+      border-top: 2px solid #808080;
+      border-left: 2px solid #808080;
+      border-right: 2px solid #FFFFFF;
+      border-bottom: 2px solid #FFFFFF;
     }
   }
 

@@ -1,0 +1,155 @@
+---
+layout: default
+title: Guestbook
+description: Sign my guestbook!
+featured_image: /images/demo.jpg
+---
+
+<section class="guestbook">
+	<div class="wrap">
+
+		<div class="guestbook__header">
+			<h1 class="title">📝 Sign My Guestbook!</h1>
+			<p class="subtitle">Leave your mark on the Information Superhighway!</p>
+		</div>
+
+		<div class="guestbook__intro">
+			<p>Thanks for stopping by! Drop me a line and let me know you were here. All the cool kids are doing it!</p>
+			<hr>
+		</div>
+
+		<form class="guestbook__form" action="{{ site.data.settings.contact_settings.form_action }}" method="post">
+
+			<input type="hidden" name="_subject" value="Guestbook Entry - {{ site.data.settings.basic_settings.site_title }}" />
+			<input type="text" name="_gotcha" style="display: none;" />
+
+			<div class="input-group">
+				<label for="name">Name *</label>
+				<input type="text" name="name" id="name" placeholder="Your name" required>
+			</div>
+
+			<div class="input-group">
+				<label for="email">Email (optional)</label>
+				<input type="email" name="_replyto" id="email" placeholder="your@email.com">
+			</div>
+
+			<div class="input-group">
+				<label for="website">Website (optional)</label>
+				<input type="text" name="website" id="website" placeholder="https://yoursite.com">
+			</div>
+
+			<div class="input-group">
+				<label for="message">Message *</label>
+				<textarea name="message" id="message" placeholder="Leave your message here..." rows="6" required></textarea>
+			</div>
+
+			<div class="input-submit">
+				<input type="submit" class="button button--fill" value="Sign Guestbook">
+			</div>
+
+		</form>
+
+		<div class="guestbook__footer">
+			<p><em>⚠️ Please be nice! All entries are reviewed before posting.</em></p>
+			<p><small>Powered by <a href="https://formspree.io" target="_blank">Formspree</a></small></p>
+		</div>
+
+	</div>
+</section>
+
+<style>
+.guestbook {
+	padding: 60px 0;
+}
+
+.guestbook .wrap {
+	max-width: 700px;
+	margin: 0 auto;
+	background: #E6E6FA;
+	border: 5px ridge #808080;
+	padding: 40px;
+	box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.4);
+}
+
+.guestbook__header {
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+.guestbook__header .title {
+	color: #FF00FF;
+	text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3);
+	margin-bottom: 10px;
+}
+
+.guestbook__intro {
+	margin-bottom: 30px;
+	text-align: center;
+}
+
+.guestbook__form {
+	margin-bottom: 30px;
+}
+
+.guestbook__form label {
+	text-transform: uppercase;
+	font-weight: bold;
+	color: #000080;
+	display: block;
+	margin-bottom: 8px;
+}
+
+.guestbook__form input[type="text"],
+.guestbook__form input[type="email"],
+.guestbook__form textarea {
+	width: 100%;
+	border: 2px inset #808080;
+	padding: 10px;
+	font-family: 'Arial', sans-serif;
+	font-size: 14px;
+}
+
+.guestbook__form input[type="text"]:focus,
+.guestbook__form input[type="email"]:focus,
+.guestbook__form textarea:focus {
+	background: #FFFF99;
+	outline: none;
+}
+
+.guestbook__form .input-submit {
+	text-align: center;
+	margin-top: 20px;
+}
+
+.guestbook__form input[type="submit"] {
+	background: #C0C0C0;
+	padding: 12px 24px;
+	border-top: 3px solid #FFFFFF;
+	border-left: 3px solid #FFFFFF;
+	border-right: 3px solid #808080;
+	border-bottom: 3px solid #808080;
+	font-weight: bold;
+	font-size: 14px;
+	cursor: pointer;
+	text-transform: uppercase;
+	box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5);
+}
+
+.guestbook__form input[type="submit"]:hover {
+	background: #D0D0D0;
+}
+
+.guestbook__form input[type="submit"]:active {
+	border-top: 3px solid #808080;
+	border-left: 3px solid #808080;
+	border-right: 3px solid #FFFFFF;
+	border-bottom: 3px solid #FFFFFF;
+	padding: 13px 23px 11px 25px;
+}
+
+.guestbook__footer {
+	text-align: center;
+	font-size: 14px;
+	color: #4B0082;
+}
+</style>

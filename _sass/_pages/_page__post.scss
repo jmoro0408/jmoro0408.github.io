@@ -7,14 +7,25 @@
 .page-post {
   .post__header {
     padding-bottom: 48px;
+    border: 4px ridge $border-color;
+    padding: 20px;
+    background: $background-alt-color;
+    box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.3);
   }
 
   .post__title {
     margin-bottom: 16px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3);
   }
 
   .post__date {
     margin-bottom: 48px;
+    background: #FFFF00;
+    color: $text-dark-color;
+    padding: 6px 12px;
+    display: inline-block;
+    font-weight: bold;
+    border: 3px solid $text-dark-color;
   }
 
   .post__featured-image {
@@ -50,6 +61,8 @@
       width: calc(100vw - 60px);
       max-width: 1140px;
       margin: 40px 0;
+      border: 5px solid $border-color;
+      box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.3);
     }
 
     h2 {
@@ -70,13 +83,15 @@
     table:not(.rouge-table) {
       min-width: 600px;
       margin: 32px 0 40px;
-      border: 2px solid $text-dark-color;
+      border: 4px ridge $border-color;
+      box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.3);
 
       thead {
-        background: $text-dark-color;
-        color: $background-color;
+        background: linear-gradient(to bottom, #C0C0C0, #808080);
+        color: $text-dark-color;
         text-align: left;
         font-weight: $bold-weight;
+        border-bottom: 3px solid $text-dark-color;
 
         th {
           font-weight: $bold-weight;
