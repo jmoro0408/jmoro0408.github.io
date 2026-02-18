@@ -15,6 +15,8 @@ menu_settings:
       url: '/projects/'
     - title: 'Blog'
       url: '/blog/'
+    - title: 'Guestbook'
+      url: '/guestbook/'
 
 footer_settings:
   logo_image:
@@ -63,19 +65,23 @@ social_settings:
   linkedin_url: 'https://www.linkedin.com/in/james-moro-b56a5575/'
 
 color_settings:
-  background_color: '#ffffff'
-  background_alt_color: '#f4f5f6'
-  text_dark_color: '#202224'
-  text_medium_color: '#6C7A89'
-  text_light_color: '#AEB3BB'
-  accent_color: '#4C60E6'
-  border_color: '#ECEDEF'
-  error_color: '#D64541'
+  background_color: '#FFFFE0'
+  background_alt_color: '#E6E6FA'
+  text_dark_color: '#000080'
+  text_medium_color: '#4B0082'
+  text_light_color: '#483D8B'
+  accent_color: '#FF00FF'
+  accent_secondary_color: '#00FFFF'
+  link_color: '#0000FF'
+  link_visited_color: '#800080'
+  border_color: '#808080'
+  error_color: '#FF0000'
 
 font_settings:
-  font_embed: '<link href="https://fonts.googleapis.com/css?family=Rubik:400,500,700|Ubuntu+Mono:400,700" rel="stylesheet">'
-  title_font: 'Rubik, sans-serif'
-  body_font: '"Ubuntu Mono", sans-serif'
+  font_embed: ''
+  title_font: "'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive"
+  body_font: "'Arial', 'Helvetica', sans-serif"
+  monospace_font: "'Courier New', 'Courier', monospace"
   regular_weight: 400
   bold_weight: 700
   site_title:

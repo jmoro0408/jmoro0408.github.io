@@ -23,6 +23,9 @@ $text-medium-color: {{ site.data.settings.color_settings.text_medium_color }};
 $text-light-color: {{ site.data.settings.color_settings.text_light_color }};
 
 $accent-color: {{ site.data.settings.color_settings.accent_color }};
+$accent-secondary-color: {{ site.data.settings.color_settings.accent_secondary_color }};
+$link-color: {{ site.data.settings.color_settings.link_color }};
+$link-visited-color: {{ site.data.settings.color_settings.link_visited_color }};
 
 $error-color: {{ site.data.settings.color_settings.error_color }};
 
@@ -31,6 +34,7 @@ $error-color: {{ site.data.settings.color_settings.error_color }};
 
 $body-font: {{ site.data.settings.font_settings.body_font }};
 $title-font: {{ site.data.settings.font_settings.title_font }};
+$monospace-font: {{ site.data.settings.font_settings.monospace_font }};
 
 $regular-weight: {{ site.data.settings.font_settings.regular_weight }};
 $bold-weight: {{ site.data.settings.font_settings.bold_weight }};

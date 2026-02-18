@@ -12,18 +12,27 @@
 .project__preview {
   position: relative;
   width: 100%;
+  border: 5px ridge $border-color;
+  padding: 20px;
+  background: $background-alt-color;
+  box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.4);
 
   &:not(:last-child) {
     margin-bottom: 56px;
   }
 
+  &:nth-child(even) {
+    background: lighten($background-alt-color, 3%);
+  }
+
   .project__title {
     margin-bottom: 32px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
 
     a {
 
       &:hover {
-        color: var(--accent);
+        color: $accent-color;
       }
     }
   }
@@ -175,8 +184,29 @@
   }
 
   .project__link {
-    display: block;
+    display: inline-block;
     margin-top: 24px;
+    background: #C0C0C0;
+    padding: 8px 16px;
+    border-top: 3px solid #FFFFFF;
+    border-left: 3px solid #FFFFFF;
+    border-right: 3px solid #808080;
+    border-bottom: 3px solid #808080;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5);
+
+    &:hover {
+      background: #D0D0D0;
+    }
+
+    &:active {
+      border-top: 3px solid #808080;
+      border-left: 3px solid #808080;
+      border-right: 3px solid #FFFFFF;
+      border-bottom: 3px solid #FFFFFF;
+      padding: 9px 15px 7px 17px;
+    }
   }
 
   .pagination {

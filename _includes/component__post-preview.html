@@ -1,8 +1,12 @@
 <article class="post__card">
-  <a href="{{ post.url | relative_url }}" class="post__link">
+  {% assign days_since_post = site.time | date: '%s' | minus: post.date | date: '%s' | divided_by: 86400 %}
+  {% if days_since_post < 30 %}
+  <img src="{{ site.baseurl }}/images/90s-assets/new.gif" alt="NEW!" class="post__new-badge">
+  {% endif %}
+  <a href="{{ post.url | relative_url }}" class="post__link">
     <div class="post__image" style="background-image: url({{ post.featured_image | relative_url }})">
     </div>
-    <time class="post__date label--small">{{ post.date | date: "%B %d, %Y" }}</time>
+    <time class="post__date label--small">{{ post.date | date: "%B %d, %Y" }}</time>
     <h5 class="post__title subtitle">{{ post.title }}</h5>
   </a>
 </article>

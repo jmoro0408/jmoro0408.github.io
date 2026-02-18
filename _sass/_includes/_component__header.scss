@@ -7,7 +7,10 @@
 // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Header
 
 .header--main {
-  padding: 40px 0;
+  padding: 20px 0;
+  background: linear-gradient(to bottom, #FFFFFF 0%, #C0C0C0 100%);
+  border-bottom: 4px ridge $border-color;
+  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.3);
 
   .header__logo {
     display: block;
@@ -15,6 +18,7 @@
     width: $logo-width;
     position: relative;
     z-index: 10;
+    border: 3px ridge $border-color;
   }
 
   .header__title {
@@ -23,7 +27,10 @@
     font-weight: $sitetitle-weight;
     letter-spacing: $sitetitle-spacing;
     line-height: 1;
-    color: $text-dark-color;
+    color: $accent-color;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3),
+                 3px 3px 0px $accent-secondary-color;
+    text-decoration: none;
 
     @include mq(tabletp) {
       font-size: $sitetitle-medium;
@@ -34,7 +41,9 @@
     }
 
     &:hover {
-      color: $accent-color;
+      color: $accent-secondary-color;
+      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3),
+                   3px 3px 0px $accent-color;
     }
   }
 
@@ -208,9 +217,31 @@
       line-height: 18px;
       display: inline-block;
       color: $text-dark-color;
-      font-weight: $button-weight;
-      letter-spacing: $button-spacing;
+      font-weight: bold;
+      letter-spacing: 0;
       text-transform: uppercase;
+      background: #C0C0C0;
+      padding: 8px 16px;
+      border-top: 3px solid #FFFFFF;
+      border-left: 3px solid #FFFFFF;
+      border-right: 3px solid #808080;
+      border-bottom: 3px solid #808080;
+      box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5);
+      text-decoration: none;
+
+      &:hover {
+        background: #D0D0D0;
+      }
+
+      &:active,
+      &.active-link {
+        border-top: 3px solid #808080;
+        border-left: 3px solid #808080;
+        border-right: 3px solid #FFFFFF;
+        border-bottom: 3px solid #FFFFFF;
+        padding: 9px 15px 7px 17px;
+        background: $accent-secondary-color;
+      }
     }
 
     .menu__cta__link {

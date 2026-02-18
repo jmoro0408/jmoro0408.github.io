@@ -19,6 +19,13 @@ h6,
 .subtitle {
   font-family: $title-font;
   color: $text-dark-color;
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3);
+}
+
+h2,
+.h2 {
+  border-bottom: 3px solid $accent-color;
+  padding-bottom: 10px;
 }
 
 h1,
@@ -180,13 +187,17 @@ blockquote {
 }
 
 a {
-  text-decoration: none;
-  color: $text-dark-color;
+  text-decoration: underline;
+  color: $link-color;
   font-weight: $bold-weight;
-  @include transition(all 120ms ease-in-out);
+
+  &:visited {
+    color: $link-visited-color;
+  }
 
   &:hover {
     color: $accent-color;
+    text-decoration: underline;
   }
 }
 
@@ -227,15 +238,20 @@ time {
   display: inline-block;
 }
 
-code {
-  font-family: $body-font;
-}
 
 ::selection {
   background: $accent-color;
-  color: $background-color;
+  color: #FFFF00;
 }
 ::-moz-selection {
   background: $accent-color;
-  color: $background-color;
+  color: #FFFF00;
+}
+
+code {
+  font-family: $monospace-font;
+  background: $accent-secondary-color;
+  color: $text-dark-color;
+  padding: 2px 4px;
+  border: 1px solid $border-color;
 }

@@ -8,6 +8,11 @@
 .hero {
 	position: relative;
 	padding: 40px 0 160px;
+	background: url('/images/90s-assets/starfield-bg.gif') center center;
+	background-color: #000080;
+	border: 5px ridge #FFD700;
+	box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+	text-align: center;
 
 	.wrap {
 		grid-gap: 0;
@@ -15,16 +20,22 @@
 
 	.title {
 		margin-bottom: 24px;
-		max-width: 380px;
+		max-width: 100%;
+		color: $accent-secondary-color;
+		text-shadow: 0 0 10px $accent-secondary-color,
+		             2px 2px 0px $accent-color;
 	}
 
 	.title .subtitle {
 		margin-bottom: 8px;
+		color: #FFFF00;
 	}
 
 	.intro {
 		position: relative;
-		max-width: 340px;
+		max-width: 100%;
+		color: #FFFFFF;
+		font-size: 18px;
 	}
 
 	.hero__cta {
@@ -34,21 +45,24 @@
 	}
 
 	@include mq(tabletp) {
-		padding: 40px 0 180px;
+		padding: 60px 0 200px;
 
 		.wrap {
-			grid-template-columns: 1fr 1fr;
+			grid-template-columns: 1fr;
+			text-align: center;
 		}
 
 		.title {
-			margin-bottom: 0;
+			margin-bottom: 24px;
 			max-width: none;
 		}
 
 		.intro {
-			align-self: end;
-			margin-bottom: -80px;
-			max-width: 458px;
+			align-self: center;
+			margin-bottom: 0;
+			max-width: 800px;
+			margin-left: auto;
+			margin-right: auto;
 		}
 
 		.hero__cta {
