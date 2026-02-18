@@ -79,7 +79,7 @@ color_settings:
 
 font_settings:
   font_embed: ''
-  title_font: "'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive"
+  title_font: "'Times New Roman', 'Times', serif"
   body_font: "'Arial', 'Helvetica', sans-serif"
   monospace_font: "'Courier New', 'Courier', monospace"
   regular_weight: 400
