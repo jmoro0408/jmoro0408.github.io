@@ -180,6 +180,10 @@ $baseurl: '{{ site.baseurl }}';
 @import "_includes/_section__about";
 @import "_includes/_section__recent-posts";
 
+// 90s Visual Elements
+@import "_includes/_marquee";
+@import "_includes/_dividers";
+
 
 
 // // - - - - - - - - - - Section styles

@@ -65,17 +65,17 @@ social_settings:
   linkedin_url: 'https://www.linkedin.com/in/james-moro-b56a5575/'
 
 color_settings:
-  background_color: '#D0E8F0'
-  background_alt_color: '#E0F0F8'
-  text_dark_color: '#000000'
-  text_medium_color: '#333333'
-  text_light_color: '#666666'
-  accent_color: '#0000EE'
-  accent_secondary_color: '#0000EE'
-  link_color: '#0000EE'
-  link_visited_color: '#551A8B'
-  border_color: '#000000'
-  error_color: '#FF0000'
+  background_color: '#E8F4F8'        # Very light sky blue
+  background_alt_color: '#F0F8FF'    # Alice blue
+  text_dark_color: '#2C3E50'         # Soft dark blue-gray (not black!)
+  text_medium_color: '#546E7A'       # Medium blue-gray
+  text_light_color: '#78909C'        # Light blue-gray
+  accent_color: '#0066CC'            # Classic web blue (softer than #0000EE)
+  accent_secondary_color: '#0099CC'  # Light blue accent
+  link_color: '#0066CC'              # Classic web blue
+  link_visited_color: '#663399'      # Rebecca purple (90s visited link)
+  border_color: '#B0BEC5'            # Light gray-blue (not black!)
+  error_color: '#E74C3C'             # Soft red
 
 font_settings:
   font_embed: ''
